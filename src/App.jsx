@@ -18,7 +18,7 @@ function MyButton() {
 function App() {
     return (
         <div>
-            <h1>Welcome to my app</h1>
+            <h1>Buttons keep track of their own state:</h1>
             <MyButton />
             <MyButton />
         </div>
